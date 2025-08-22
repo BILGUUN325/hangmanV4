@@ -1,0 +1,41 @@
+body {
+font-family: sans-serif;
+text-align: center;
+background-color: #c5c4c5;
+cursor: url("./images/disney-cartoons-bolt-bolt-pack.png"), auto;
+}
+
+h1 {
+color: rgba(131, 69, 6, 0.966);
+}
+
+button {
+color: rgb(15, 16, 14);
+background-color: #ececf2;
+border-radius: 50%;
+margin-top: 5%;
+padding: 10px;
+font-size: 16px;
+cursor: pointer;
+}
+
+#keyboard {
+background: color #ececf2; ;
+border-radius: 20px;
+padding: 10px;
+}
+
+#keyboard button {
+margin: 3px;
+cursor: pointer;
+border: 1px solid;
+}
+
+#wordDisplay {
+font-weight: 900;
+font-size: 24px;
+margin: 20px;
+}
+.fails {
+    margin-top: 3%;
+}
